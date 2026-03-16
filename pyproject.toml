@@ -1,0 +1,14 @@
+[project]
+name = "words-tools"
+version = "0.1.0"
+description = "Local scripts for word list classification and glossary generation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "deep-translator>=1.11.4",
+  "eng-to-ipa>=0.0.2",
+  "nltk>=3.9.2",
+]
+
+[tool.uv]
+package = false
